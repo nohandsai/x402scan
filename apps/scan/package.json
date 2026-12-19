@@ -28,7 +28,7 @@
     "@dnd-kit/sortable": "10.0.0",
     "@dnd-kit/utilities": "3.2.2",
     "@hookform/resolvers": "^5.2.2",
-    "@lmnr-ai/lmnr": "^0.7.4",
+    "@lmnr-ai/lmnr": "^0.8.5",
     "@openrouter/ai-sdk-provider": "^1.5.4",
     "@opentelemetry/api-logs": "^0.211.0",
     "@opentelemetry/exporter-logs-otlp-http": "^0.211.0",
