@@ -12,12 +12,12 @@ catalog:
   server-only: ^0.0.1
   superjson: ^2.2.6
   typescript: ^5.9.3
-  zod: ^4.4.3
+  zod: ^4.6.6
   tsx: ^4.21.0
   tsup: ^8.5.1
   viem: ^2.47.0
   '@signinwithethereum/siwe': ^4.1.0
-  vitest: ^4.0.16
+  vitest: ^4.1.0
   rimraf: ^5.0.5
 
 catalogs:
@@ -69,11 +69,11 @@ catalogs:
     '@tanstack/react-query': ^5.90.16
     '@tanstack/react-query-devtools': ^5.91.2
   trigger:
-    '@trigger.dev/sdk': &TRIGGER_SDK_VERSION ^4.3.2
-    '@trigger.dev/build': ^4.3.2
-    trigger.dev: ^4.3.2
+    '@trigger.dev/sdk': &TRIGGER_SDK_VERSION 4.5.6
+    '@trigger.dev/build': 4.5.6
+    trigger.dev: 4.5.6
 overrides:
-  '@auth/core': 0.40.0
+  '@auth/core': 0.41.3
   'viem': 2.51.2
   '@walletconnect/utils': ^2.23.9
   'vite@7': ^7.3.8
@@ -92,6 +92,42 @@ overrides:
   'body-parser@2': ^2.4.0
   'sharp': ^0.35.5
   'undici@5': ^6.29.1
+  'next-auth': 5.0.0-beta.32
+  'axios@1': ^1.20.0
+  '@grpc/grpc-js@1': ^1.14.5
+  '@hono/node-server@1': ^1.19.10
+  '@isaacs/brace-expansion@5': ^5.0.1
+  '@toon-format/toon@2': ^2.3.1
+  'brace-expansion@2': ^2.1.2
+  'browserslist': ^4.28.7
+  'deepmerge-ts@7': ^8.0.0
+  'defu@6': ^6.1.5
+  'fast-uri@3': ^3.1.7
+  'flatted@3': ^3.4.2
+  'form-data@4': ^4.0.6
+  'glob@10': ^10.5.0
+  'h3@1': ^1.15.6
+  'hono@4': ^4.12.25
+  'ip-address@10': ^10.3.1
+  'js-yaml@3': ^3.15.2
+  'js-yaml@4': ^4.3.2
+  'jws@4': ^4.0.1
+  'lodash@4': ^4.18.0
+  'lodash-es@4': ^4.18.0
+  'minimatch@9': ^9.0.7
+  'minimatch@10': ^10.2.3
+  'mysql2@3': ^3.22.0
+  'nanoid@3': ^3.3.18
+  'path-to-regexp@8': ^8.4.0
+  'postcss@8': ^8.5.18
+  'preact@10': ^10.27.3
+  'protobufjs@8': ^8.4.1
+  'proxy-addr@2': ^2.0.8
+  'rollup@4': ^4.59.0
+  'smol-toml@1': ^1.7.1
+  'socket.io-parser@4': ^4.2.7
+  'source-map-js@1': ^1.2.2
+  'tar@6': ^8.0.2
 
 # Postinstall/build scripts: only @coinbase/x402 may run them; the rest were
 # silently skipped under pnpm 10 and stay disabled to keep behavior identical.
