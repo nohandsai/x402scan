@@ -268,13 +268,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.19.10
-        version: 1.19.20(hono@4.12.28)
+        version: 1.19.20(hono@4.13.16)
       dotenv:
         specifier: catalog:env
         version: 17.2.3
       hono:
         specifier: ^4.12.25
-        version: 4.12.28
+        version: 4.13.16
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -7883,6 +7883,10 @@ packages:
     resolution: {integrity: sha512-YwUvVpSF7m1yOblFPrU3Hbo8XhPheBoiyfGuII6z19LnOr6JpDnyyp7LFNrfV56wS8tpvtBFGRISHN02pDdLOA==}
     engines: {node: '>=16.9.0'}
 
+  hono@4.13.16:
+    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+    engines: {node: '>=16.9.0'}
+
   html-encoding-sniffer@4.0.0:
     resolution: {integrity: sha512-Y22oTqIU4uuPgEemfz7NDJz6OeKf12Lsu+QC+s3BVpda64lTiMYCyGwg5ki4vFxkMwQdeZDl2adZoqUgdFuTgQ==}
     engines: {node: '>=18'}
@@ -12413,6 +12417,10 @@ snapshots:
   '@hono/node-server@1.19.20(hono@4.12.28)':
     dependencies:
       hono: 4.12.28
+
+  '@hono/node-server@1.19.20(hono@4.13.16)':
+    dependencies:
+      hono: 4.13.16
 
   '@hookform/resolvers@5.2.2(react-hook-form@7.71.1(react@19.2.2))':
     dependencies:
@@ -20568,6 +20576,8 @@ snapshots:
   help-me@5.0.0: {}
 
   hono@4.12.28: {}
+
+  hono@4.13.16: {}
 
   html-encoding-sniffer@4.0.0:
     dependencies:
