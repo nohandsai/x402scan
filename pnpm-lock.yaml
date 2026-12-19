@@ -267,8 +267,8 @@ importers:
   apps/proxy:
     dependencies:
       '@hono/node-server':
-        specifier: ^1.19.10
-        version: 1.19.20(hono@4.13.16)
+        specifier: ^2.1.6
+        version: 2.1.13(hono@4.13.16)
       dotenv:
         specifier: catalog:env
         version: 17.2.3
@@ -2130,6 +2130,12 @@ packages:
   '@hono/node-server@1.19.20':
     resolution: {integrity: sha512-b9Pd/OQ0/jmr0G1ai8plJ2DIYopm+7sKq6c5SVw7prr70dTObLso9lPIstkZuz3FXT4U4bD82bYY6/pwfIUsng==}
     engines: {node: '>=18.14.1'}
+    peerDependencies:
+      hono: ^4.12.25
+
+  '@hono/node-server@2.1.13':
+    resolution: {integrity: sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==}
+    engines: {node: '>=20'}
     peerDependencies:
       hono: ^4.12.25
 
@@ -12423,6 +12429,10 @@ snapshots:
       yargs: 17.7.2
 
   '@hono/node-server@1.19.20(hono@4.13.16)':
+    dependencies:
+      hono: 4.13.16
+
+  '@hono/node-server@2.1.13(hono@4.13.16)':
     dependencies:
       hono: 4.13.16
 
