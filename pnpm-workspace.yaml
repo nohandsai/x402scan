@@ -71,7 +71,7 @@ catalogs:
   trigger:
     '@trigger.dev/sdk': &TRIGGER_SDK_VERSION 4.5.6
     '@trigger.dev/build': 4.5.6
-    trigger.dev: 4.5.6
+    trigger.dev: 4.5.9
 overrides:
   '@auth/core': 0.41.3
   'viem': 2.51.2

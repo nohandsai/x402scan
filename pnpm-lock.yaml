@@ -149,8 +149,8 @@ catalogs:
       specifier: 4.5.6
       version: 4.5.6
     trigger.dev:
-      specifier: 4.5.6
-      version: 4.5.6
+      specifier: 4.5.9
+      version: 4.5.9
   trpc:
     '@trpc/client':
       specifier: ^11.8.1
@@ -833,7 +833,7 @@ importers:
         version: link:../../packages/internal/configurations/typescript
       trigger.dev:
         specifier: catalog:trigger
-        version: 4.5.6(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
+        version: 4.5.9(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
       typescript:
         specifier: 'catalog:'
         version: 5.9.3
@@ -882,7 +882,7 @@ importers:
         version: link:../../packages/internal/configurations/typescript
       trigger.dev:
         specifier: catalog:trigger
-        version: 4.5.6(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
+        version: 4.5.9(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
       tsx:
         specifier: 'catalog:'
         version: 4.21.0
@@ -5634,12 +5634,20 @@ packages:
     resolution: {integrity: sha512-KV4AaOY43bN9cBhFgIhLXH6cBx+tpBlfi7VwJX79tVhDB4Ro9uvWlIO9/2av9TfSLKVLC2UEwYdpgyKUAXieIA==}
     engines: {node: '>=18.20.0'}
 
+  '@trigger.dev/build@4.5.9':
+    resolution: {integrity: sha512-CAZTBZBqErQSPjl0T0C/EB3vwS5pMNVGruYtzQIaCXnKXfg0abGRiH1sNrj7M2buGm+h8ttbpWfssyb/GlvGdA==}
+    engines: {node: '>=18.20.0'}
+
   '@trigger.dev/core@4.5.6':
     resolution: {integrity: sha512-G4moEUr3UeQ44AcbEoW8picaWBO+akw89u4fNDfIqXlR3LVCVgrDx2BGdCeopMSKuNVKfdCtmfZf8LphK8gIvg==}
     engines: {node: '>=18.20.0'}
 
-  '@trigger.dev/schema-to-json@4.5.6':
-    resolution: {integrity: sha512-SN+jErWBQx/EBXGz18ZPWxUbz39DfuiY3cKO0S9inzcPJTvn8fhiSKnZ//0SF+UQ47e0wZxMOyZg9y62uclrNw==}
+  '@trigger.dev/core@4.5.9':
+    resolution: {integrity: sha512-tXmIxg31Z5cPAXZozvTxLhHY8r8dbDNIFsaKZAcPYLSnaPMCK7uwJufYDLpvLmfNStPvs9x4DNAD4UW3ClyUIA==}
+    engines: {node: '>=18.20.0'}
+
+  '@trigger.dev/schema-to-json@4.5.9':
+    resolution: {integrity: sha512-R3rZJFHVW92NMXRZtmxS1laP8sZdRTCioDBmLH4hsqXmsvnPwOZQEBSnW/7kJGIzW6B2DF/esLAAr6ArfGGwrg==}
     engines: {node: '>=18.20.0'}
     peerDependencies:
       '@sinclair/typebox': '>=0.34.30'
@@ -10324,8 +10332,8 @@ packages:
     resolution: {integrity: sha512-L0Orpi8qGpRG//Nd+H90vFB+3iHnue1zSSGmNOOCh1GLJ7rUKVwV2HvijphGQS2UmhUZewS9VgvxYIdgr+fG1A==}
     hasBin: true
 
-  trigger.dev@4.5.6:
-    resolution: {integrity: sha512-WNIraouJvInvuQlPUaNWJgRlIhcIM0L/m4nwamu29uNRbVHzhU2NXwTgJGv43o2GsJ8X/k0x0bBkpA2NqdR7wA==}
+  trigger.dev@4.5.9:
+    resolution: {integrity: sha512-2MgUqMD6CnUhmefFDRiYy86lQ0h/j/QFkL9NE3JgDNQfxrOVxWHYDLwclc6USUEn1liSiTAc7EqHfKyvNn2rUQ==}
     engines: {node: '>=18.20.0'}
     hasBin: true
 
@@ -17020,6 +17028,22 @@ snapshots:
       - typescript
       - utf-8-validate
 
+  '@trigger.dev/build@4.5.9(bufferutil@4.0.9)(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(utf-8-validate@5.0.10)':
+    dependencies:
+      '@prisma/config': 6.19.2(magicast@0.3.5)
+      '@trigger.dev/core': 4.5.9(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
+      mlly: 1.8.0
+      pkg-types: 1.3.1
+      resolve: 1.22.11
+      tinyglobby: 0.2.15
+      tsconfck: 3.1.3(typescript@5.9.3)
+    transitivePeerDependencies:
+      - bufferutil
+      - magicast
+      - supports-color
+      - typescript
+      - utf-8-validate
+
   '@trigger.dev/core@4.5.6(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)':
     dependencies:
       '@bugsnag/cuid': 3.2.1
@@ -17062,10 +17086,52 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@trigger.dev/schema-to-json@4.5.6(bufferutil@4.0.9)(superstruct@2.0.2)(supports-color@10.2.2)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))':
+  '@trigger.dev/core@4.5.9(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)':
+    dependencies:
+      '@bugsnag/cuid': 3.2.1
+      '@electric-sql/client': 1.0.14
+      '@google-cloud/precise-date': 4.0.0
+      '@jsonhero/path': 1.0.21
+      '@opentelemetry/api': 1.9.1
+      '@opentelemetry/api-logs': 0.218.0
+      '@opentelemetry/core': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-logs-otlp-http': 0.218.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-metrics-otlp-http': 0.218.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/exporter-trace-otlp-http': 0.218.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/host-metrics': 0.38.3(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.218.0(@opentelemetry/api@1.9.1)(supports-color@10.2.2)
+      '@opentelemetry/resources': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-logs': 0.218.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-metrics': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-base': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-node': 2.7.1(@opentelemetry/api@1.9.1)
+      '@opentelemetry/semantic-conventions': 1.41.1
+      '@s2-dev/streamstore': 0.22.10(supports-color@10.2.2)
+      dequal: 2.0.3
+      eventsource: 3.0.7
+      eventsource-parser: 3.1.0
+      execa: 8.0.1
+      humanize-duration: 3.33.1
+      jose: 5.10.0
+      nanoid: 3.3.20
+      prom-client: 15.1.3
+      socket.io: 4.7.4(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
+      socket.io-client: 4.7.5(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
+      std-env: 3.10.0
+      tinyexec: 0.3.2
+      uncrypto: 0.1.3
+      zod: 3.25.76
+      zod-error: 1.5.0
+      zod-validation-error: 1.5.0(zod@3.25.76)
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
+  '@trigger.dev/schema-to-json@4.5.9(bufferutil@4.0.9)(superstruct@2.0.2)(supports-color@10.2.2)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))':
     dependencies:
       '@sodaru/yup-to-json-schema': 2.0.1
-      '@trigger.dev/core': 4.5.6(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
+      '@trigger.dev/core': 4.5.9(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
       effect: 3.22.6
       zod: 3.25.76
       zod-to-json-schema: 3.25.2(zod@3.25.76)
@@ -22416,7 +22482,7 @@ snapshots:
   porto@0.2.35(0393d4f52319aaeda6b51a5d250c065a):
     dependencies:
       '@wagmi/core': 2.22.1(@tanstack/query-core@5.90.16)(@types/react@19.2.2)(react@19.2.2)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.2))(viem@2.51.2(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6))
-      hono: 4.12.28
+      hono: 4.13.16
       idb-keyval: 6.2.2
       mipd: 0.0.7(typescript@5.9.3)
       ox: 0.9.14(typescript@5.9.3)(zod@4.6.7)
@@ -22436,7 +22502,7 @@ snapshots:
   porto@0.2.35(@tanstack/react-query@5.90.16(react@19.2.4))(@wagmi/core@2.22.1(react@19.2.4)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.4))(viem@2.51.2(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76)))(react@19.2.4)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.4))(viem@2.51.2(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76))(wagmi@2.19.1(@tanstack/react-query@5.90.16(react@19.2.4))(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(react@19.2.4)(supports-color@10.2.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(viem@2.51.2(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76))(ws@8.23.3(bufferutil@4.0.9)(utf-8-validate@5.0.10))(zod@3.25.76)):
     dependencies:
       '@wagmi/core': 2.22.1(react@19.2.4)(typescript@5.9.3)(use-sync-external-store@1.4.0(react@19.2.4))(viem@2.51.2(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@3.25.76))
-      hono: 4.12.28
+      hono: 4.13.16
       idb-keyval: 6.2.2
       mipd: 0.0.7(typescript@5.9.3)
       ox: 0.9.14(typescript@5.9.3)(zod@4.6.7)
@@ -23631,7 +23697,7 @@ snapshots:
 
   tree-kill@1.2.2: {}
 
-  trigger.dev@4.5.6(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3)):
+  trigger.dev@4.5.9(@cfworker/json-schema@4.1.1)(bufferutil@4.0.9)(react@19.2.4)(superstruct@2.0.2)(typescript@5.9.3)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3)):
     dependencies:
       '@clack/prompts': 0.11.0
       '@depot/cli': 0.0.1-cli.2.80.0
@@ -23645,9 +23711,9 @@ snapshots:
       '@opentelemetry/sdk-trace-node': 2.7.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.41.1
       '@s2-dev/streamstore': 0.22.10(supports-color@10.2.2)
-      '@trigger.dev/build': 4.5.6(bufferutil@4.0.9)(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(utf-8-validate@5.0.10)
-      '@trigger.dev/core': 4.5.6(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
-      '@trigger.dev/schema-to-json': 4.5.6(bufferutil@4.0.9)(superstruct@2.0.2)(supports-color@10.2.2)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
+      '@trigger.dev/build': 4.5.9(bufferutil@4.0.9)(magicast@0.3.5)(supports-color@10.2.2)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@trigger.dev/core': 4.5.9(bufferutil@4.0.9)(supports-color@10.2.2)(utf-8-validate@5.0.10)
+      '@trigger.dev/schema-to-json': 4.5.9(bufferutil@4.0.9)(superstruct@2.0.2)(supports-color@10.2.2)(utf-8-validate@5.0.10)(valibot@1.2.0(typescript@5.9.3))
       ansi-escapes: 7.2.0
       braces: 3.0.3
       c12: 1.11.2(magicast@0.3.5)
